@@ -1,6 +1,6 @@
 FROM alpine
 
-ARG PGBADGER_VER=13.4
+ARG PGBADGER_VER=14.0
 
 RUN \
   apk update && \
